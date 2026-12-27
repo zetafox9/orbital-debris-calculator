@@ -1,0 +1,6 @@
+{
+  "name": "Orbital Debris Calculator",
+  "description": "A single-file close-approach decision tool for a Class 9–10 astronomy camp, built to evaluate satellite conjunction alerts, countdowns, and avoidance burn decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
